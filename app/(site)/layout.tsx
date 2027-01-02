@@ -6,5 +6,5 @@ import "./site.css";
 export const revalidate = 86400;
 
 export default function SiteLayout({ children }: { children: React.ReactNode }) {
-  return <CartProvider>{children}</CartProvider>;
+  return <CartProvider><div className="topline" aria-hidden="true" />{children}</CartProvider>;
 }

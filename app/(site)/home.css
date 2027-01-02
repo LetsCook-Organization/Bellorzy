@@ -17,6 +17,9 @@ h2 { font-size: clamp(32px, 3.6vw, 50px); }
 @keyframes blink { 45%, 55% { transform: scaleY(0.06); } }
 
 /* The bar at the top: thin, white, words only. Links use the same left and right edges as the page. */
+/* The thin line above the menu. It uses the same blue as the band above the footer. */
+.topline, .foot-band { background: linear-gradient(90deg, var(--midnight) 8%, #1b2b66 38%, var(--midnight) 64%); }
+.topline { height: 8px; }
 .bar { --bar: 52px; --edge: max(var(--gutter), calc((100vw - 1240px) / 2 + var(--gutter))); position: relative; z-index: 40; display: flex; align-items: center; height: var(--bar); padding: 0 var(--edge); background: #fff; }
 .home > .bar { position: sticky; top: 0; }
 .logo { position: relative; flex: none; line-height: 0; }
@@ -273,7 +276,7 @@ h2 { font-size: clamp(32px, 3.6vw, 50px); }
 .foot-cols h2 + ul { margin-top: 12px; }
 .foot-cols li a { display: inline-block; padding: 7px 0; color: var(--midnight); font-size: 16px; font-weight: 500; line-height: 1.4; }
 /* The brand band. Midnight, with the night blue the owl wears when the lights are off. */
-.foot-band { background: linear-gradient(90deg, var(--midnight) 8%, #1b2b66 38%, var(--midnight) 64%); color: #fff; }
+.foot-band { color: #fff; }
 .foot-band > div { display: flex; align-items: center; gap: 14px 28px; max-width: 1240px; min-height: 104px; margin: 0 auto; padding: 20px var(--gutter); }
 .foot-band a { display: grid; place-items: center; line-height: 0; }
 .foot-band p { color: #c5d0f0; font-size: 16px; white-space: nowrap; }
